@@ -20,3 +20,7 @@ Each row of `frontier_ai_lab_whistleblowers.csv` is one person. The columns are:
 | `homepage` | Their personal website, if known. Often empty. |
 | `wikipedia` | Their Wikipedia page, if one exists. Often empty. |
 | `notes` | Extra context: exact dates, later interviews or testimony, disputes, and caveats about sources. |
+
+## License
+
+This list is dedicated to the public domain under [CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/). See [LICENSE](LICENSE). The dedication covers the compilation and notes, not the articles, posts or quotes it links to.
