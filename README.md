@@ -1,4 +1,4 @@
-Auto-updating csv with the world's latest AI whistleblower, via Duet.
+Auto-updating csv with the world's latest AI whistleblower info, via Duet.
 
 ## Columns
 
